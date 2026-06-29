@@ -1,0 +1,26 @@
+# Dependency directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables / Secrets (CRITICAL for security)
+.env
+backend/.env
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+
+# Local uploads and test files
+backend/uploads/
+verification_results.txt
+backend/verification_results.txt
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
